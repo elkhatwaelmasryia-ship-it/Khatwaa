@@ -102,8 +102,8 @@ transform:translateX(130%);animation:sweep 5s ease-in-out 3s infinite}
 .cta small{font-size:.85rem;opacity:.85;font-weight:500}
 
 /* icon row */
-.icons{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
-.ico{display:flex;flex-direction:column;align-items:center;gap:8px;padding:2px 0;font-weight:700;font-size:.74rem;text-align:center;
+.icons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 4px}
+.ico{display:flex;flex-direction:column;align-items:center;gap:8px;padding:2px 0;font-weight:700;font-size:.8rem;text-align:center;
 background:none;border:0;cursor:pointer;transition:transform .25s var(--ease)}
 .ico .c{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;border:2px solid #fff;
 transition:transform .25s var(--ease)}
@@ -125,12 +125,13 @@ transition:transform .25s var(--ease)}
 .pt b{display:block;font-size:.98rem;font-weight:800;line-height:1.4}
 .pt span{display:block;font-size:.88rem;color:var(--mute);line-height:1.6;font-weight:500}
 
-/* key links (maps + platform) */
-.row.soon{opacity:.7;cursor:default}
-.row.soon:active{transform:none}
-.row .chip.t{background:linear-gradient(145deg,#f2584a,#d93025)}
-.row .tag{margin-inline-start:auto;font-size:.76rem;font-weight:700;color:var(--blue);background:rgba(63,155,208,.14);padding:3px 10px;border-radius:99px;white-space:nowrap}
-.keys{display:grid;gap:10px}
+/* platform tile (soon state) */
+.ico.soon{cursor:default;opacity:.92}
+.ico.soon:active{transform:none}
+.ico.soon:hover .c{transform:none}
+.ico .sn{font-size:.62rem;font-weight:700;color:var(--blue);background:rgba(63,155,208,.14);padding:1px 8px;border-radius:99px;margin-top:-4px}
+.plat{background:#fff;box-shadow:0 12px 18px -9px rgba(30,106,147,.5);border-color:#fff;position:relative;border:2px solid #e3edf4}
+.plat .emb{display:block;width:70%;height:70%;aspect-ratio:auto;transform:translate(3%,-5%)}
 
 /* complaints + legal */
 .cmp p{font-size:.92rem;line-height:1.8;color:#27415a;margin-bottom:12px;font-weight:500}
@@ -142,7 +143,6 @@ transition:transform .25s var(--ease)}
 .row span{display:flex;flex-direction:column;line-height:1.35}
 .row span small{font-size:.78rem;color:var(--mute);font-weight:500}
 .row span b{direction:ltr;unicode-bidi:isolate;text-align:right;font-size:1.12rem;font-weight:800;letter-spacing:.03em}
-.keys .row span b{direction:rtl;unicode-bidi:normal;text-align:start;font-size:1rem;letter-spacing:0}
 .legal{margin-top:6px;text-align:center;color:rgba(13,34,52,.55);font-size:.78rem;line-height:1.9;animation:rise 1s var(--ease) 2.1s both}
 .legal p+p{margin-top:2px}
 .legal .en{letter-spacing:.05em;margin-top:6px;color:rgba(13,34,52,.4)}
@@ -294,16 +294,9 @@ animation:fall var(--t,.7s) cubic-bezier(.45,0,.9,.6) forwards}
 <a class="ico" data-go="جاري فتح تيك توك" href="https://www.tiktok.com/@khatwaaa" target="_blank" rel="noopener"><span class="c tk"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.1v13.2a2.8 2.8 0 1 1-2-2.7V9.3a5.9 5.9 0 1 0 5.1 5.9V8.6a7.5 7.5 0 0 0 4.4 1.4V6.9A4.4 4.4 0 0 1 16.6 2z"/></svg></span>تيك توك</a>
 <!-- LOCATION: change the href of this link to change the map location -->
 <a class="ico" data-go="جاري فتح الخريطة" href="https://maps.app.goo.gl/WRhcrpikDk6u7qZ56" target="_blank" rel="noopener"><span class="c loc"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></span>الموقع</a>
+<!-- PLATFORM TILE: set the link on the KHATWA_LINKS line at the bottom of this file; until then it shows "soon" and is not clickable -->
+<a class="ico soon" data-link="platform"><span class="c plat"><i class="emb"></i></span>منصة الخطوة<small class="sn">قريبًا</small></a>
 <button class="ico" type="button" data-open="nums"><span class="c num"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/><path d="M15 3h2v3h3v2h-3v3h-2V8h-3V6h3z"/></svg></span>أرقام أخرى</button>
-</div>
-</section>
-
-<!-- key links: set the two addresses on the KHATWA_LINKS line in the script at the bottom of this file -->
-<section class="blk glass card" style="--d:1.62s">
-<h2>روابط مهمة</h2>
-<div class="keys">
-<a class="row soon" data-link="maps"><span class="chip t"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></span><span><b>فرعنا على جوجل ماب</b><small>اعرف طريقك لينا</small></span><em class="tag" style="font-style:normal">قريبًا</em></a>
-<a class="row soon" data-link="platform"><span class="chip b"><svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg></span><span><b>منصة الخطوة</b><small>التعلم والمتابعة أونلاين</small></span><em class="tag" style="font-style:normal">قريبًا</em></a>
 </div>
 </section>
 
@@ -372,7 +365,7 @@ animation:fall var(--t,.7s) cubic-bezier(.45,0,.9,.6) forwards}
 
 <script>
 /* ===== EDIT HERE: paste the full link between the quotes. Leave "" and the card shows "soon" (nothing broken). ===== */
-var KHATWA_LINKS={maps:"",platform:""};
+var KHATWA_LINKS={platform:""};
 </script>
 <script>
 (function(){
@@ -382,7 +375,7 @@ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matc
 $('yr').textContent=new Date().getFullYear();
 (function(){var els=document.querySelectorAll('[data-link]');
 for(var j=0;j<els.length;j++){var u=(KHATWA_LINKS[els[j].getAttribute('data-link')]||'').trim();
-if(/^https?:\/\//i.test(u)){var a=els[j];a.href=u;a.target='_blank';a.rel='noopener';a.classList.remove('soon');var t=a.querySelector('.tag');if(t)t.textContent='افتح'}}})();
+if(/^https?:\/\//i.test(u)){var a=els[j];a.href=u;a.target='_blank';a.rel='noopener';a.classList.remove('soon');var t=a.querySelector('.sn');if(t)t.remove()}}})();
 
 /* welcome: every fresh visit */
 function enter(){
