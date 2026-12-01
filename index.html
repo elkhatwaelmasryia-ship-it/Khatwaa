@@ -263,7 +263,7 @@ animation:fall var(--t,.7s) cubic-bezier(.45,0,.9,.6) forwards}
 .tg{position:fixed;z-index:95;top:calc(12px + env(safe-area-inset-top,0px));left:14px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(30,106,147,.25);background:rgba(255,255,255,.75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px -10px rgba(22,79,110,.6);transition:transform .25s var(--ease)}
 .tg:active{transform:scale(.92)}
 .tg svg{width:20px;height:20px;fill:var(--blue)}
-.tg .sun{display:none} .tgh{position:fixed;z-index:94;top:calc(12px + env(safe-area-inset-top,0px));left:64px;margin-top:9px;height:24px;display:flex;align-items:center;padding:0 10px;border-radius:12px;font:500 .64rem/1 inherit;font-family:inherit;color:var(--mute);background:rgba(255,255,255,.72);border:1px solid rgba(30,106,147,.16);opacity:0;transform:translateX(-6px);transition:opacity .5s,transform .5s;pointer-events:none;white-space:nowrap} .tgh.on{opacity:1;transform:none;pointer-events:auto} html[data-theme=dark] .tgh{background:rgba(20,38,54,.82);border-color:rgba(109,193,242,.25)}
+.tg .sun{display:none} .tgh{position:fixed;z-index:94;top:calc(12px + env(safe-area-inset-top,0px));left:64px;margin-top:10px;height:22px;display:flex;align-items:center;padding:0 9px;border-radius:11px;font:500 .6rem/1 inherit;font-family:inherit;color:var(--mute);background:rgba(255,255,255,.72);border:1px solid rgba(30,106,147,.16);opacity:0;transform:translateX(-6px);transition:opacity .5s,transform .5s;pointer-events:none;white-space:nowrap} .tgh.on{opacity:1;transform:none;pointer-events:auto} html[data-theme=dark] .tgh{background:rgba(20,38,54,.82);border-color:rgba(109,193,242,.25)}
 html[data-theme=dark]{color-scheme:dark;background:#08121c}
 html[data-theme=dark]{--ink:#e9f2f9;--mute:#9db2c3;--blue:#6dc1f2;--sky:#4aa8e0}
 html[data-theme=dark] .tg{background:rgba(20,38,54,.8);border-color:rgba(109,193,242,.3)}
@@ -299,7 +299,7 @@ html[data-theme=dark] .w>span{background-image:linear-gradient(100deg,var(--ink)
 *,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}
 .w>span{-webkit-text-fill-color:var(--ink);color:var(--ink);background:none}
 .slogan::after{width:120px}#rain{display:none}}
-</style><script>document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('kh-theme'))return}catch(e){}var h=document.createElement('div');h.className='tgh';h.setAttribute('role','note');h.textContent='عينك وجعتك؟ غيّر اللون من هنا';document.body.appendChild(h);function rm(){h.classList.remove('on');setTimeout(function(){h.remove()},600)}setTimeout(function(){h.classList.add('on')},3800);setTimeout(rm,12000);h.addEventListener('click',rm);var t=document.getElementById('tg');t&&t.addEventListener('click',rm)});</script>
+</style><script>document.addEventListener('DOMContentLoaded',function(){try{if(localStorage.getItem('kh-theme'))return}catch(e){}var h=document.createElement('div');h.className='tgh';h.setAttribute('role','note');h.textContent='عينك وجعتك؟';document.body.appendChild(h);function rm(){h.classList.remove('on');setTimeout(function(){h.remove()},600)}setTimeout(function(){h.classList.add('on')},3800);setTimeout(rm,12000);h.addEventListener('click',rm);var t=document.getElementById('tg');t&&t.addEventListener('click',rm)});</script>
 <noscript><style>.sheet-wrap{display:none}</style></noscript>
 </head>
 <body class="pre">
